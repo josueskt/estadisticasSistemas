@@ -1,0 +1,14 @@
+
+
+input[type="checkbox"] {
+  margin-right: 6px;
+}
+.flex {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.flex input[type="number"] {
+  border-radius: 5px;
+}
