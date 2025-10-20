@@ -16,8 +16,8 @@
         <label *ngFor="let os of ['Windows', 'Linux', 'macOS']">
           <input
             type="checkbox"
-            [checked]="selectedSystems.includes(os)"
-            (click)="updateChart(os)"
+            [checked]="selectedSystems.includes(os+ '%')"
+            (click)="updateChart(os+ '%')"
           />
           {{ os }}
         </label>
